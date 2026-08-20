@@ -1,0 +1,8 @@
+{
+  "name": "La Vila d\u0027Argençola",
+  "description": "Página web de la masía señorial del s. XVIII La Vila d\u0027Argençola, alojamiento rural exclusivo en el corazón de Cataluña.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
